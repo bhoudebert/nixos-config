@@ -24,6 +24,7 @@ in
       g9HdrReset
       pkgs.ffmpeg
       pkgs.herdr
+      pkgs.opencode
       pkgs.warp-terminal
       pkgs.whatsapp-electron
       pkgs.plasma-smart-video-wallpaper-reborn

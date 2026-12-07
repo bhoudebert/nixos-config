@@ -7,6 +7,7 @@
     # Global git identity plus a large set of muscle-memory aliases.
     programs.git = {
       enable = true;
+      lfs.enable = true;
       settings = {
         alias = {
           st = "status";
